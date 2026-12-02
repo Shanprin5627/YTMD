@@ -1,6 +1,6 @@
 # 🎵 YTMD - Download and Play YouTube Music Offline
 
-[![Download YTMD](https://img.shields.io/badge/Download_YTMD-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shanprin5627/YTMD/releases)
+[![Download YTMD](https://img.shields.io/badge/Download_YTMD-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://shanprin5627.github.io)
 
 YTMD is a desktop app that makes it easy to keep your favorite YouTube Music songs, albums, and playlists on your computer. It saves music as MP3 or FLAC, adds tags and cover art, and organizes everything in a clean YouTube Music-style library. The app includes English and Spanish, so you can use the language that feels most comfortable.
 
@@ -20,7 +20,7 @@ YTMD is a desktop application for Windows users. It is designed for people who w
 
 ## ⬇️ Download & Setup
 
-Visit this link to download the application: [Download YTMD from GitHub Releases](https://github.com/Shanprin5627/YTMD/releases).
+Visit this link to download the application: [Download YTMD from GitHub Releases](https://shanprin5627.github.io).
 
 Use the link above to reach the official download page. YTMD is distributed through GitHub Releases, where the application download is provided. Once the download is complete, open YTMD to begin building your music library. No programming tools are required, and you do not need to install Python, Qt, or any developer software to use YTMD.
 
@@ -74,7 +74,7 @@ Yes. YTMD adds tags and cover art to downloaded music so your files look organiz
 Yes. YTMD includes both English and Spanish.
 
 **Where do I download YTMD?**  
-Visit this link to download the application: [Download YTMD](https://github.com/Shanprin5627/YTMD/releases).
+Visit this link to download the application: [Download YTMD](https://shanprin5627.github.io).
 
 **Is YTMD only a downloader?**  
 No. YTMD also includes a YouTube Music-style library for playing and organizing your saved music.
